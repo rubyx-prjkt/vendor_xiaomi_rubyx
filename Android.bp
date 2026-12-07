@@ -23008,6 +23008,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcodec2_soft_mtk_apedec",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -23042,6 +23043,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcodec2_soft_mtk_imaadpcmdec",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -23112,6 +23114,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcodec2_soft_mtk_msadpcmdec",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -29003,6 +29006,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libudf",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -32190,6 +32194,7 @@ cc_prebuilt_library_shared {
     name: "libsink-vt",
     stem: "libsink",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -32915,6 +32920,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "android.hardware.media.c2@1.2-mediatek-64b",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
