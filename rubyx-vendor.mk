@@ -1618,7 +1618,7 @@ PRODUCT_PACKAGES += \
     libmlipay_isee@1.1 \
     libmml \
     libmnetlink_v104 \
-    libmnl \
+    libmnl_mtk \
     libmp3dec_mtk \
     libmpbase \
     libmsnr \
