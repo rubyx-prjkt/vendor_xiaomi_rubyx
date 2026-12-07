@@ -1570,7 +1570,7 @@ PRODUCT_PACKAGES += \
     libfeatureiodrv_mem \
     libfiltersimulation \
     libforkexecwrap \
-    libformatter \
+    libformatter_mtk \
     libgamehdr \
     libged \
     libgf_ca \
