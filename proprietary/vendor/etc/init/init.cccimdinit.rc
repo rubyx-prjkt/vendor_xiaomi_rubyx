@@ -37,6 +37,7 @@ service ccci_mdinit /vendor/bin/ccci_mdinit 0
     oneshot
 
 service ccci3_mdinit /vendor/bin/ccci_mdinit 2
+    disabled
     user system
     group radio system
     class core
