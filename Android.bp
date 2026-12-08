@@ -23935,7 +23935,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libdpframework",
                 "liblog",
-                "libutils",
+                "libutils_mtk",
                 "libcutils",
                 "libhardware",
                 "libnativewindow",

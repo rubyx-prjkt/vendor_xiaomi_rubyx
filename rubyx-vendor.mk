@@ -61,7 +61,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/RingbackVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/RingbackVol_ParamUnitDesc.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/SmartPa_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/SmartPa_AudioParam.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/SmartPa_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/SmartPa_ParamUnitDesc.xml \
-    vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/SoundEnhancement_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/SoundEnhancement_AudioParam.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/SoundEnhancement_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/SoundEnhancement_ParamUnitDesc.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/SpeechDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/SpeechDMNR_AudioParam.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16/SpeechDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16/SpeechDMNR_ParamUnitDesc.xml \
@@ -180,7 +179,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/RingbackVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/RingbackVol_ParamUnitDesc.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/SmartPa_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/SmartPa_AudioParam.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/SmartPa_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/SmartPa_ParamUnitDesc.xml \
-    vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/SoundEnhancement_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/SoundEnhancement_AudioParam.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/SoundEnhancement_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/SoundEnhancement_ParamUnitDesc.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/SpeechDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/SpeechDMNR_AudioParam.xml \
     vendor/xiaomi/rubyx/proprietary/vendor/etc/audio_param_m16u/SpeechDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_m16u/SpeechDMNR_ParamUnitDesc.xml \
